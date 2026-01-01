@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alibaba Cloud Deploy Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Alibaba Cloud Deploy Test</h1>
+        <p class="description">Production-ready Node.js environment verification.</p>
+        
+        <div class="card">
+            <h2>System Diagnostics</h2>
+            <p>Verify backend connectivity and environment variables.</p>
+            <div class="button-container">
+                <button id="callApiBtn">Run API Diagnostics</button>
+            </div>
+            <div id="result" class="result-box">Ready for testing...</div>
+        </div>
+
+        <div class="footer">
+            <p>Server Status: <span style="color: #48bb78;">● Online</span></p>
+            <p>Last Sync: <span id="serverTime">Fetching...</span></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
